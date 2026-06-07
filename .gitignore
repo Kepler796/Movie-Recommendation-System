@@ -1,0 +1,9 @@
+models/similarity_matrix.pkl
+movies_list.pkl
+similarity_matrix.pkl
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
